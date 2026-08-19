@@ -1,0 +1,6 @@
+[project]
+name = "service-scope-checker"
+version = "1.0.0"
+description = "Локальный CLI для проверки состава коммерческой услуги"
+requires-python = ">=3.12"
+license = { text = "MIT" }

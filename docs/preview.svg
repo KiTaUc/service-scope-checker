@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#18242f"/>
+  <rect x="68" y="62" width="1064" height="506" rx="28" fill="#f5f1ea"/>
+  <text x="126" y="142" font-family="Arial" font-size="24" fill="#5e6d76">ЛОКАЛЬНАЯ ПРОВЕРКА СОСТАВА УСЛУГИ</text>
+  <text x="126" y="220" font-family="Georgia" font-size="62" fill="#18242f">Service Scope Checker</text>
+  <rect x="126" y="284" width="910" height="66" rx="12" fill="#dce8ef"/>
+  <text x="154" y="326" font-family="Arial" font-size="24" fill="#18242f">Проверка результата, границ, исключений, сроков и приёмки</text>
+  <rect x="126" y="376" width="910" height="66" rx="12" fill="#f2ddd2"/>
+  <text x="154" y="418" font-family="Arial" font-size="24" fill="#18242f">Подсветка коммерческих пробелов до отправки клиенту</text>
+  <text x="126" y="506" font-family="Arial" font-size="24" fill="#5e6d76">JSON-ввод · Markdown/JSON-отчёт · без внешних сервисов</text>
+</svg>
